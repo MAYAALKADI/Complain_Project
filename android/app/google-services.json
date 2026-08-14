@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "325208691791",
+    "project_id": "project2cms",
+    "storage_bucket": "project2cms.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:325208691791:android:b3cc63f4552a771ba3463a",
+        "android_client_info": {
+          "package_name": "com.example.complain_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADWMJ7xTGfbmf7QbbY0VedXVe231q2HyY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
